@@ -52,7 +52,7 @@ numOfGuesses = 7
 end
     -- Repeat the game
     print('Would you like to go again? (y/n)')
-        newGame = io.read():lower()
+        newGame = string.lower(io.read())
     end
 
     -- Exit message
